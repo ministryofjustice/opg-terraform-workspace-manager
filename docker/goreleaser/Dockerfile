@@ -1,3 +1,3 @@
-FROM goreleaser/goreleaser:v2.19.0@sha256:b62e651c2fd9e7b1c94133a4e5d131187649e45aeeca137fbf4940f0f654ad08
+FROM goreleaser/goreleaser:v2.20.5@sha256:f7b88afd5a1bcb05c66068df2dd64b08a217587798d5d213d0bbc19029024b80
 
 RUN apk upgrade --no-cache ca-certificates ca-certificates-bundle
